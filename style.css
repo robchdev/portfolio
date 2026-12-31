@@ -5,7 +5,7 @@
   /* type */
   --font:-apple-system,BlinkMacSystemFont,"Inter",system-ui,sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-  --text-xs:12px; --text-sm:14px; --text-md:15px; --text-base:17px; --text-lg:20px; --text-xl:24px; --text-stat:32px;
+  --text-xs:12px; --text-sm:14px; --text-md:15px; --text-base:17px; --text-lg:20px; --text-xl:24px;
   --text-h2:clamp(28px, 4vw, 38px); --text-h1:clamp(36px, 6vw, 62px);
   --lh-tight:1.05; --lh-head:1.15; --lh-body:1.6;
   --track-tight:-.03em; --track-snug:-.02em; --track-caps:.06em;
@@ -49,9 +49,6 @@ a { color:var(--accent); }
 .btn.primary { background:var(--accent); color:var(--accent-ink); }
 .btn.ghost { border-color:var(--line); color:var(--ink); background:var(--surface); }
 .btn:hover { filter:brightness(1.08); }
-.stats { display:flex; flex-wrap:wrap; gap:var(--s3) var(--s7); margin-top:var(--s9); padding-top:var(--s7); border-top:var(--hair) solid var(--line); }
-.stats div { font-size:var(--text-md); color:var(--soft); }
-.stats strong { display:block; font-size:var(--text-stat); letter-spacing:var(--track-tight); color:var(--ink); }
 
 /* Tech strip */
 .tech { list-style:none; margin:0; padding:var(--s5) 0; display:flex; flex-wrap:wrap; gap:var(--s2); border-top:var(--hair) solid var(--line); border-bottom:var(--hair) solid var(--line); }
