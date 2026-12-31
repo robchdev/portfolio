@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="robchdev">
 <meta property="og:title" content="robchdev · La tua app, sull'App Store">
-<meta property="og:description" content="Pubblico, aggiorno e sviluppo app per iPhone, iPad, Mac e Apple Watch. 8 app mie in vendita sull'App Store. Prezzi fissi.">
+<meta property="og:description" content="Pubblico, aggiorno e sviluppo app per iPhone, iPad, Mac e Apple Watch. 13 app mie in vendita sull'App Store. Prezzi fissi.">
 <meta property="og:url" content="https://robchdev.github.io/portfolio/">
 <meta property="og:image" content="https://robchdev.github.io/portfolio/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,6 +20,7 @@
 <link rel="icon" href="apps/6822468442.png">
 <link rel="stylesheet" href="style.css">
 <script src="lang.js"></script>
+<script src="app.js" defer></script>
 </head>
 <body>
 
@@ -29,6 +30,7 @@
     <nav>
       <a class="hide-sm" href="#services"><span lang="en">Services</span><span lang="it">Servizi</span></a>
       <a class="hide-sm" href="#cases"><span lang="en">Work</span><span lang="it">Lavori</span></a>
+      <a href="apps/"><span lang="en">Apps</span><span lang="it">App</span></a>
       <a href="#contact"><span lang="en">Contact</span><span lang="it">Contatti</span></a>
       <a href="#" onclick="return switchLanguage()"><span lang="en">Italiano</span><span lang="it">English</span></a>
     </nav>
@@ -36,6 +38,35 @@
 </header>
 
 <main id="top">
+  <section class="stage" id="stage" style="--world:#120d1c" aria-label="App">
+    <div class="stage-glow" aria-hidden="true"></div>
+    <div class="wrap stage-in">
+      <div class="stage-text" id="stage-text">
+        <p class="stage-name"><img src="apps/6769525005.png" width="44" height="44" alt=""><span>Ninna</span></p>
+        <h2 class="stage-line"><span lang="en">Falling asleep, by the fire.</span><span lang="it">Addormentarsi, davanti al camino.</span></h2>
+        <p class="stage-desc"><span lang="en">Fireplaces, white noise and guided breathing.</span><span lang="it">Camini, rumore bianco e respirazione guidata.</span></p>
+        <div class="actions"><a class="btn stage-main" href="https://apps.apple.com/app/id6769525005">App Store</a><a class="btn stage-more" href="https://robchdev.github.io/ninna-site/"><span lang="en">Visit its website</span><span lang="it">Vai al suo sito</span></a></div>
+      </div>
+      <div class="posters" id="posters">
+        <button type="button" class="poster" data-pos="center"><img src="shots/apps/6769525005-1.jpg" srcset="shots/apps/6769525005-1.jpg 460w, shots/apps/6769525005-1@2x.jpg 860w" sizes="340px" width="460" height="996" alt=""></button>
+        <button type="button" class="poster" data-pos="right"><img src="shots/apps/6769525005-2.jpg" srcset="shots/apps/6769525005-2.jpg 460w, shots/apps/6769525005-2@2x.jpg 860w" sizes="340px" width="460" height="996" alt=""></button>
+        <button type="button" class="poster" data-pos="left"><img src="shots/apps/6769525005-3.jpg" srcset="shots/apps/6769525005-3.jpg 460w, shots/apps/6769525005-3@2x.jpg 860w" sizes="340px" width="460" height="996" alt=""></button>
+      </div>
+      <div class="dock" id="dock" hidden>
+        <button type="button" class="dock-play" id="stage-play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="i-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+        <button type="button" class="dock-app" data-id="6769525005" aria-label="Ninna"><img src="apps/6769525005.png" width="52" height="52" alt=""></button>
+        <button type="button" class="dock-app" data-id="6764685861" aria-label="Guanix"><img src="apps/6764685861.png" width="52" height="52" alt=""></button>
+        <button type="button" class="dock-app" data-id="6822468442" aria-label="AirDial"><img src="apps/6822468442.png" width="52" height="52" alt=""></button>
+        <button type="button" class="dock-app" data-id="6761083329" aria-label="Halloween 3D Painter"><img src="apps/6761083329.png" width="52" height="52" alt=""></button>
+        <button type="button" class="dock-app" data-id="1508191437" aria-label="Dittu"><img src="apps/1508191437.png" width="52" height="52" alt=""></button>
+        <button type="button" class="dock-app" data-id="6774271420" aria-label="Girovago"><img src="apps/girovago.png" width="52" height="52" alt=""></button>
+        <button type="button" class="dock-app" data-id="1359998860" aria-label="Appecedario"><img src="apps/1359998860.png" width="52" height="52" alt=""></button>
+        <button type="button" class="dock-app" data-id="6823354511" aria-label="PilotDesk"><img src="apps/pilotdesk.png" width="52" height="52" alt=""></button>
+        <button type="button" class="dock-app" data-id="6824465509" aria-label="RoomQuote"><img src="apps/roomquote.png" width="52" height="52" alt=""></button>
+      </div>
+    </div>
+  </section>
+
   <div class="wrap hero">
   <div class="hero-text">
     <span class="kicker"><span lang="en">iOS &amp; Mac developer</span><span lang="it">Sviluppatore iOS e Mac</span></span>
@@ -48,15 +79,10 @@
       <a class="btn ghost" href="#work"><span lang="en">See my apps</span><span lang="it">Guarda le mie app</span></a>
     </div>
     <div class="stats">
-      <div><strong>8</strong><span lang="en">apps live on the App Store</span><span lang="it">app in vendita sull'App Store</span></div>
+      <div><strong>13</strong><span lang="en">apps live on the App Store</span><span lang="it">app in vendita sull'App Store</span></div>
       <div><strong>4</strong><span lang="en">platforms: iPhone, iPad, Mac, Watch</span><span lang="it">piattaforme: iPhone, iPad, Mac, Watch</span></div>
       <div><strong>EN · IT</strong><span lang="en">store listings in both languages</span><span lang="it">schede store in due lingue</span></div>
     </div>
-  </div>
-  <div class="hero-art" aria-hidden="true">
-    <img src="shots/roomquote.jpg" width="440" height="956" alt="">
-    <img src="shots/airdial.jpg" width="440" height="956" alt="">
-    <img src="shots/pilotdesk.jpg" width="440" height="956" alt="">
   </div>
   </div>
   <div class="wrap">
@@ -69,8 +95,8 @@
     <div class="wrap">
       <h2 lang="en">What I can do for you</h2>
       <h2 lang="it">Cosa posso fare per te</h2>
-      <p class="sub" lang="en">Starting prices. Write to me first and I'll give you a fixed quote before any work begins.</p>
-      <p class="sub" lang="it">Prezzi di partenza. Scrivimi prima e ti do un prezzo fisso prima di iniziare.</p>
+      <p class="sub" lang="en">Write to me and I'll give you a fixed quote before any work begins.</p>
+      <p class="sub" lang="it">Scrivimi e ti do un prezzo fisso prima di iniziare.</p>
       <div class="services">
         <article class="card featured">
           <span class="badge"><span lang="en">Most requested</span><span lang="it">Il più richiesto</span></span>
@@ -79,7 +105,6 @@
           <p lang="it">L'app è pronta ma App Store Connect è un labirinto. La porto dal build all'approvazione.</p>
           <ul lang="en"><li>Signing, certificates, upload</li><li>Listing, keywords, screenshots</li><li>Privacy labels and policy page</li><li>In-app purchases and subscriptions</li><li>Replies to App Review</li></ul>
           <ul lang="it"><li>Firme, certificati, caricamento</li><li>Scheda, parole chiave, screenshot</li><li>Etichette privacy e pagina privacy</li><li>Acquisti in-app e abbonamenti</li><li>Risposte alla revisione Apple</li></ul>
-          <p class="price"><span lang="en">from</span><span lang="it">da</span> <strong>149 €</strong></p>
         </article>
         <article class="card">
           <h3 lang="en">Update an old app</h3><h3 lang="it">Aggiorno la tua app</h3>
@@ -87,7 +112,6 @@
           <p lang="it">Apple vuole rimuoverla perché non è aggiornata, o non compila più? La rimetto in pari e invio la nuova versione.</p>
           <ul lang="en"><li>Latest Xcode and iOS SDK</li><li>CocoaPods to Swift Package Manager</li><li>Deprecated APIs, privacy manifest</li><li>New screenshot sizes</li></ul>
           <ul lang="it"><li>Xcode e SDK iOS attuali</li><li>Da CocoaPods a Swift Package Manager</li><li>API deprecate, privacy manifest</li><li>Screenshot nei nuovi formati</li></ul>
-          <p class="price"><span lang="en">from</span><span lang="it">da</span> <strong>249 €</strong></p>
         </article>
         <article class="card">
           <h3 lang="en">Fixes and features</h3><h3 lang="it">Correzioni e nuove funzioni</h3>
@@ -95,7 +119,6 @@
           <p lang="it">Un bug che non trovi, o una funzione che gli utenti chiedono da tempo.</p>
           <ul lang="en"><li>SwiftUI and UIKit</li><li>Widgets, Live Activities, Control Center</li><li>Apple Watch companion apps</li><li>StoreKit 2, LiDAR / RoomPlan</li></ul>
           <ul lang="it"><li>SwiftUI e UIKit</li><li>Widget, Live Activity, Centro di Controllo</li><li>App per Apple Watch</li><li>StoreKit 2, LiDAR / RoomPlan</li></ul>
-          <p class="price"><span lang="en">from</span><span lang="it">da</span> <strong>89 €</strong></p>
         </article>
         <article class="card">
           <h3 lang="en">A new app</h3><h3 lang="it">Un'app nuova</h3>
@@ -103,7 +126,6 @@
           <p lang="it">Dall'idea all'App Store: design, sviluppo, scheda e lancio, per iPhone, iPad, Mac o Watch.</p>
           <ul lang="en"><li>Clickable prototype first</li><li>Native Swift, or React Native when it fits</li><li>English and Italian</li></ul>
           <ul lang="it"><li>Prima un prototipo da provare</li><li>Swift nativo, o React Native quando conviene</li><li>Italiano e inglese</li></ul>
-          <p class="price"><span lang="en">from</span><span lang="it">da</span> <strong lang="en">1,500 €</strong><strong lang="it">1.500 €</strong></p>
         </article>
       </div>
     </div>
@@ -115,67 +137,69 @@
       <h2 lang="it">App che ho creato e pubblicato</h2>
       <p class="sub" lang="en">All designed, built and shipped by me, from the first line of code to the store listing.</p>
       <p class="sub" lang="it">Tutte progettate, sviluppate e pubblicate da me, dalla prima riga di codice alla scheda dello store.</p>
-      <div class="showcase">
-        <figure>
-          <img src="shots/airdial.jpg" width="440" height="956" alt="AirDial on iPhone: a dial to set the air conditioner temperature" loading="lazy">
-          <figcaption><strong>AirDial</strong><span lang="en">Air conditioner remote for iPhone, Mac and Watch. Talks to the unit directly over Wi-Fi; widgets and Live Activity.</span><span lang="it">Telecomando per condizionatori su iPhone, Mac e Watch. Parla al condizionatore direttamente in Wi-Fi; widget e Live Activity.</span></figcaption>
-        </figure>
-        <figure>
-          <img src="shots/pilotdesk.jpg" width="440" height="956" alt="PilotDesk on iPhone: a Mac terminal with a custom keyboard" loading="lazy">
-          <figcaption><strong>PilotDesk</strong><span lang="en">Terminal, files and remote desktop for your Mac from iPhone and iPad. In App Review.</span><span lang="it">Terminale, file e desktop remoto del Mac da iPhone e iPad. In revisione da Apple.</span></figcaption>
-        </figure>
-        <figure>
-          <img src="shots/roomquote.jpg" width="440" height="956" alt="RoomQuote on iPhone: a scanned floor plan with a shopping list" loading="lazy">
-          <figcaption><strong>RoomQuote</strong><span lang="en">Scans a room with LiDAR and turns it into a floor plan, materials and costs. In App Review.</span><span lang="it">Scansiona la stanza col LiDAR e la trasforma in pianta, materiali e costi. In revisione da Apple.</span></figcaption>
-        </figure>
+      <div class="chips app-filters" role="group" aria-label="Filter" hidden>
+        <button type="button" class="chip" data-filter="all" aria-pressed="true"><span lang="en">All</span><span lang="it">Tutte</span></button>
+        <button type="button" class="chip" data-filter="home" aria-pressed="false"><span lang="en">Home</span><span lang="it">Casa</span></button>
+        <button type="button" class="chip" data-filter="tools" aria-pressed="false"><span lang="en">Work tools</span><span lang="it">Lavoro</span></button>
+        <button type="button" class="chip" data-filter="family" aria-pressed="false"><span lang="en">Kids and sleep</span><span lang="it">Bimbi e sonno</span></button>
+        <button type="button" class="chip" data-filter="fun" aria-pressed="false"><span lang="en">Fun</span><span lang="it">Svago</span></button>
       </div>
-
+      <p class="sr-only" id="app-count" role="status"></p>
       <div class="apps">
-        <a class="app" href="https://apps.apple.com/app/id6822468442"><img src="apps/6822468442.png" alt=""><div><strong>AirDial</strong><span lang="en">Utilities · iPhone, Mac, Watch</span><span lang="it">Utility · iPhone, Mac, Watch</span></div></a>
-        <a class="app" href="https://apps.apple.com/app/id6764685861"><img src="apps/6764685861.png" alt=""><div><strong>Guanix</strong><span lang="en">AI assistant · iPhone, iPad</span><span lang="it">Assistente AI · iPhone, iPad</span></div></a>
-        <a class="app" href="https://apps.apple.com/app/id6771560719"><img src="apps/6771560719.png" alt=""><div><strong>Food Expire</strong><span lang="en">Pantry and expiry dates</span><span lang="it">Dispensa e scadenze</span></div></a>
-        <a class="app" href="https://apps.apple.com/app/id6769525005"><img src="apps/6769525005.png" alt=""><div><strong>Ninna</strong><span lang="en">Sleep sounds</span><span lang="it">Suoni per dormire</span></div></a>
-        <a class="app" href="https://apps.apple.com/app/id1359998860"><img src="apps/1359998860.png" alt=""><div><strong>Appecedario</strong><span lang="en">Alphabet for kids</span><span lang="it">Alfabeto per bambini</span></div></a>
-        <a class="app" href="https://apps.apple.com/app/id1508191437"><img src="apps/1508191437.png" alt=""><div><strong>Dittu</strong><span lang="en">Calabrian proverbs</span><span lang="it">Proverbi calabresi</span></div></a>
-        <a class="app" href="https://apps.apple.com/app/id6761083329"><img src="apps/6761083329.png" alt=""><div><strong>Halloween 3D Painter</strong><span lang="en">3D painting</span><span lang="it">Pittura 3D</span></div></a>
-        <a class="app" href="https://apps.apple.com/app/id1534951302"><img src="apps/1534951302.png" alt=""><div><strong>Halloween Stickers</strong><span lang="en">iMessage stickers</span><span lang="it">Sticker per iMessage</span></div></a>
+        <a class="app" data-id="6822468442" data-cat="home" href="https://apps.apple.com/app/id6822468442"><img src="apps/6822468442.png" alt=""><div><strong>AirDial</strong><span lang="en">Utilities · iPhone, Mac, Watch</span><span lang="it">Utility · iPhone, Mac, Watch</span></div></a>
+        <a class="app" data-id="6764685861" data-cat="tools" href="https://apps.apple.com/app/id6764685861"><img src="apps/6764685861.png" alt=""><div><strong>Guanix</strong><span lang="en">AI assistant · iPhone, iPad</span><span lang="it">Assistente AI · iPhone, iPad</span></div></a>
+        <a class="app" data-id="6771560719" data-cat="home" href="https://apps.apple.com/app/id6771560719"><img src="apps/6771560719.png" alt=""><div><strong>Food Expire</strong><span lang="en">Pantry and expiry dates</span><span lang="it">Dispensa e scadenze</span></div></a>
+        <a class="app" data-id="6769525005" data-cat="family" href="https://apps.apple.com/app/id6769525005"><img src="apps/6769525005.png" alt=""><div><strong>Ninna</strong><span lang="en">Sleep sounds</span><span lang="it">Suoni per dormire</span></div></a>
+        <a class="app" data-id="1359998860" data-cat="family" href="https://apps.apple.com/app/id1359998860"><img src="apps/1359998860.png" alt=""><div><strong>Appecedario</strong><span lang="en">Alphabet for kids</span><span lang="it">Alfabeto per bambini</span></div></a>
+        <a class="app" data-id="1508191437" data-cat="fun" href="https://apps.apple.com/app/id1508191437"><img src="apps/1508191437.png" alt=""><div><strong>Dittu</strong><span lang="en">Calabrian proverbs</span><span lang="it">Proverbi calabresi</span></div></a>
+        <a class="app" data-id="6761083329" data-cat="fun" href="https://apps.apple.com/app/id6761083329"><img src="apps/6761083329.png" alt=""><div><strong>Halloween 3D Painter</strong><span lang="en">3D painting</span><span lang="it">Pittura 3D</span></div></a>
+        <a class="app" data-id="1534951302" data-cat="fun" href="https://apps.apple.com/app/id1534951302"><img src="apps/1534951302.png" alt=""><div><strong>Halloween Stickers</strong><span lang="en">iMessage stickers</span><span lang="it">Sticker per iMessage</span></div></a>
+        <a class="app" data-id="6823354511" data-cat="tools" href="https://apps.apple.com/app/id6823354511"><img src="apps/pilotdesk.png" alt=""><div><strong>PilotDesk</strong><span lang="en">Your Mac's terminal, files and desktop from iPhone and iPad</span><span lang="it">Terminale, file e desktop del Mac da iPhone e iPad</span></div></a>
+        <a class="app" data-id="6824465509" data-cat="home" href="https://apps.apple.com/app/id6824465509"><img src="apps/roomquote.png" alt=""><div><strong>RoomQuote</strong><span lang="en">Scan a room, get floor plan, materials and costs</span><span lang="it">Scansioni la stanza e hai pianta, materiali e costi</span></div></a>
+        <a class="app" data-id="6825464200" data-cat="home" href="https://apps.apple.com/app/id6825464200"><img src="apps/tidytv.png" alt=""><div><strong>TidyTV</strong><span lang="en">TV remote and speed-up</span><span lang="it">Telecomando e pulizia per la TV</span></div></a>
+        <a class="app" data-id="6774271420" data-cat="fun" href="https://apps.apple.com/app/id6774271420"><img src="apps/girovago.png" alt=""><div><strong>Girovago</strong><span lang="en">Geography quiz: flags and capitals</span><span lang="it">Quiz di geografia: bandiere e capitali</span></div></a>
+        <a class="app" data-id="6845298006" data-cat="fun" href="https://apps.apple.com/app/id6845298006"><img src="apps/artree.png" alt=""><div><strong>Christmas AR Tree</strong><span lang="en">Send wishes with an augmented reality tree</span><span lang="it">Auguri con l'albero di Natale in realtà aumentata</span></div></a>
       </div>
+      <p class="all-apps"><a class="btn ghost" href="apps/"><span lang="en">All apps and their websites</span><span lang="it">Tutte le app e i loro siti</span></a></p>
     </div>
   </section>
 
   <section id="cases">
     <div class="wrap">
-      <h2 lang="en">Recent work</h2>
-      <h2 lang="it">Lavori recenti</h2>
-      <p class="sub" lang="en">Three real problems, and how they were solved.</p>
-      <p class="sub" lang="it">Tre problemi veri, e come li ho risolti.</p>
+      <h2><span lang="en">It's all in the details</span><span lang="it">La differenza è nei dettagli</span></h2>
+      <p class="sub"><span lang="en">Four apps released or rebuilt in the last few months, and the idea that makes each one worth opening.</span><span lang="it">Quattro app uscite o rinnovate negli ultimi mesi, e l'idea per cui vale la pena aprirle.</span></p>
       <div class="cases">
-        <article class="case">
-          <img src="apps/1359998860.png" width="256" height="256" alt="">
-          <div>
-            <p class="case-tag" lang="en">Update · Removal warning</p><p class="case-tag" lang="it">Aggiornamento · Avviso di rimozione</p>
-            <h3>Appecedario</h3>
-            <p lang="en">A kids' app first released in 2018. Apple warned it would be removed for not being updated. I moved it to Swift Package Manager and the current SDK, made the ads child-safe with no tracking, added an English version and new games, set up Xcode Cloud, and sent the new version to review.</p>
-            <p lang="it">App per bambini uscita nel 2018. Apple aveva avvisato che l'avrebbe rimossa perché non aggiornata. L'ho portata a Swift Package Manager e all'SDK attuale, ho reso la pubblicità adatta ai bambini e senza tracciamento, aggiunto la versione inglese e nuovi giochi, impostato Xcode Cloud e inviato la nuova versione.</p>
+        <article class="case" style="--world:#2b160d">
+          <div class="case-text">
+            <p class="case-app">Ninna</p>
+            <h3><span lang="en">A fire that is never the same twice.</span><span lang="it">Un fuoco che non si ripete mai.</span></h3>
+            <p><span lang="en">Most sleep apps loop a video. Here the flames are drawn live by the phone: throw in a log and they flare up, throw in a pinecone and they change colour.</span><span lang="it">Di solito nelle app per dormire il camino è un video che ricomincia. Qui le fiamme le disegna il telefono, in quel momento: lanci un ciocco e si alzano, lanci una pigna e cambiano colore.</span></p>
           </div>
+          <img src="shots/apps/6769525005-1@2x.jpg" width="860" height="1862" alt="" loading="lazy">
         </article>
-        <article class="case">
-          <img src="apps/6822468442.png" width="256" height="256" alt="">
-          <div>
-            <p class="case-tag" lang="en">New app · iPhone, Mac, Watch</p><p class="case-tag" lang="it">App nuova · iPhone, Mac, Watch</p>
-            <h3>AirDial</h3>
-            <p lang="en">A remote for Midea air conditioners that talks to the unit directly over Wi-Fi, with a protocol written natively in Swift. Widgets, Live Activity, Control Center, a Mac notch panel and an Apple Watch app. Three versions approved in its first week.</p>
-            <p lang="it">Telecomando per condizionatori Midea che parla col condizionatore direttamente in Wi-Fi, con il protocollo scritto in Swift. Widget, Live Activity, Centro di Controllo, pannello nella tacca del Mac e app per Apple Watch. Tre versioni approvate nella prima settimana.</p>
+        <article class="case" style="--world:#4a0f0c">
+          <div class="case-text">
+            <p class="case-app">Dittu</p>
+            <h3><span lang="en">From a list of proverbs to a good morning.</span><span lang="it">Da un elenco di proverbi a un buongiorno.</span></h3>
+            <p><span lang="en">Online since 2020, redone from top to bottom. Every day a Calabrian saying on a photo of the region, ready to send with a dedication, plus local events and an Apple Watch app.</span><span lang="it">Online dal 2020, rifatta da cima a fondo. Ogni giorno un detto su una foto della Calabria, pronto da mandare con una dedica. Più sagre, eventi e l'app per Apple Watch.</span></p>
           </div>
+          <img src="shots/apps/1508191437-1@2x.jpg" width="860" height="1862" alt="" loading="lazy">
         </article>
-        <article class="case">
-          <img src="apps/pilotdesk.png" width="256" height="256" alt="">
-          <div>
-            <p class="case-tag" lang="en">New app · iPhone, iPad</p><p class="case-tag" lang="it">App nuova · iPhone, iPad</p>
-            <h3>PilotDesk</h3>
-            <p lang="en">Terminal, files, monitoring and remote desktop for a Mac from iPhone and iPad, with a companion Mac app distributed outside the store, signed and notarized. Also works with Linux and Windows over SSH.</p>
-            <p lang="it">Terminale, file, monitoraggio e desktop remoto del Mac da iPhone e iPad, con un'app Mac compagna distribuita fuori dallo store, firmata e notarizzata. Funziona anche con Linux e Windows via SSH.</p>
+        <article class="case" style="--world:#7a2c0a">
+          <div class="case-text">
+            <p class="case-app">RoomQuote</p>
+            <h3><span lang="en">From an empty room to a signed quote.</span><span lang="it">Da una stanza vuota al preventivo firmato.</span></h3>
+            <p><span lang="en">Scan the walls with the iPhone and get floor plan, litres of paint, boxes of tiles and costs. The client signs on the screen, on site.</span><span lang="it">Scansioni le pareti con l'iPhone e hai pianta, litri di pittura, scatole di piastrelle e costi. Il cliente firma sullo schermo, sul posto.</span></p>
           </div>
+          <img src="shots/apps/6824465509-1@2x.jpg" width="860" height="1862" alt="" loading="lazy">
+        </article>
+        <article class="case" style="--world:#a34a06">
+          <div class="case-text">
+            <p class="case-app">Appecedario</p>
+            <h3><span lang="en">Saved from removal, and grown up.</span><span lang="it">Stava per sparire, è tornata più bella.</span></h3>
+            <p><span lang="en">Released in 2018, and Apple was about to remove it for lack of updates. It came back with new games, handwriting that checks each stroke, an English version and no tracking.</span><span lang="it">Uscita nel 2018, Apple stava per toglierla perché ferma da anni. È tornata con giochi nuovi, la scrittura che controlla ogni tratto, la versione inglese e nessun tracciamento.</span></p>
+          </div>
+          <img src="shots/apps/1359998860-1@2x.jpg" width="860" height="1862" alt="" loading="lazy">
         </article>
       </div>
     </div>
@@ -243,12 +267,47 @@
         <h2 lang="it">Raccontami la tua app</h2>
         <p class="sub" lang="en">Answer within the day, in English or Italian.</p>
         <p class="sub" lang="it">Risposta in giornata, in italiano o in inglese.</p>
-        <a class="btn primary" href="mailto:roberto.chiarelladev@gmail.com?subject=App%20project"><span lang="en">Write an email</span><span lang="it">Scrivimi una email</span></a>
+        <form class="quote" id="quote" hidden>
+          <fieldset><legend><span lang="en">What do you need?</span><span lang="it">Cosa ti serve?</span></legend>
+            <div class="picks">
+              <label class="pick"><input type="radio" name="service" value="publish" checked><span><span lang="en">Publish my app</span><span lang="it">Pubblicare la mia app</span></span></label>
+              <label class="pick"><input type="radio" name="service" value="update"><span><span lang="en">Update an old app</span><span lang="it">Aggiornare un'app vecchia</span></span></label>
+              <label class="pick"><input type="radio" name="service" value="fix"><span><span lang="en">Fix or add something</span><span lang="it">Correggere o aggiungere qualcosa</span></span></label>
+              <label class="pick"><input type="radio" name="service" value="new"><span><span lang="en">Build a new app</span><span lang="it">Creare un'app nuova</span></span></label>
+            </div></fieldset>
+          <fieldset><legend><span lang="en">Where does it run?</span><span lang="it">Dove deve girare?</span></legend>
+            <div class="picks">
+              <label class="pick"><input type="checkbox" name="platform" value="iPhone" checked><span>iPhone</span></label>
+              <label class="pick"><input type="checkbox" name="platform" value="iPad"><span>iPad</span></label>
+              <label class="pick"><input type="checkbox" name="platform" value="Mac"><span>Mac</span></label>
+              <label class="pick"><input type="checkbox" name="platform" value="Apple Watch"><span>Apple Watch</span></label>
+              <label class="pick"><input type="checkbox" name="platform" value="Android"><span>Android</span></label>
+            </div></fieldset>
+          <label class="note-label" for="quote-note"><span lang="en">Tell me more (optional)</span><span lang="it">Raccontami di più (facoltativo)</span></label>
+          <textarea id="quote-note" name="note" rows="3" maxlength="1200"></textarea>
+          <button type="submit" class="btn primary"><span lang="en">Prepare the email</span><span lang="it">Prepara l'email</span></button>
+          <p class="quote-hint"><span lang="en">It opens your mail app with everything filled in. Nothing is sent until you press send.</span><span lang="it">Si apre la tua app di posta con tutto già scritto. Non parte nulla finché non premi invia.</span></p>
+        </form>
+        <noscript><a class="btn primary" href="mailto:roberto.chiarelladev@gmail.com?subject=App%20project"><span lang="en">Write an email</span><span lang="it">Scrivimi una email</span></a></noscript>
         <a class="mail" href="mailto:roberto.chiarelladev@gmail.com">roberto.chiarelladev@gmail.com</a>
       </div>
     </div>
   </section>
 </main>
+
+<dialog id="app-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-head">
+    <img id="dialog-icon" src="apps/6822468442.png" width="56" height="56" alt="">
+    <div><h2 id="dialog-title"></h2><p id="dialog-desc"></p></div>
+    <button type="button" class="dialog-close" id="dialog-close" aria-label="Close"><span aria-hidden="true">×</span></button>
+  </div>
+  <div class="dialog-shots" id="dialog-shots" tabindex="0" role="region" aria-label="Screenshots"></div>
+  <div class="dialog-foot">
+    <a class="btn primary" id="dialog-store" href="https://apps.apple.com/developer/id1205354915">App Store</a>
+    <a class="btn ghost" id="dialog-site" href="apps/"><span lang="en">Website</span><span lang="it">Sito</span></a>
+    <span class="dialog-nav"><button type="button" class="btn ghost" id="dialog-prev"><span lang="en">Previous</span><span lang="it">Precedente</span></button><button type="button" class="btn ghost" id="dialog-next"><span lang="en">Next</span><span lang="it">Successiva</span></button></span>
+  </div>
+</dialog>
 
 <footer>
   <div class="wrap">
