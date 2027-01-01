@@ -98,7 +98,7 @@ section h2 { font-size:var(--text-h2); letter-spacing:var(--track-tight); line-h
 .case p { margin:0; font-size:var(--text-md); }
 .case .case-app { margin-bottom:var(--s2); font-weight:var(--weight-bold); }
 .case img { width:100%; height:auto; margin-top:var(--s7); border-radius:var(--radius-lg); box-shadow:0 20px 50px rgb(0 0 0 / .4); transform:rotate(4deg); transition:transform .8s cubic-bezier(.16,1,.3,1); }
-.case:hover img { transform:translateY(-34px) rotate(0deg); }
+@media (hover:hover) and (min-width:521px) { .case:hover img { transform:translateY(-34px) rotate(0deg); } }
 .case-tag { font-size:var(--text-sm); font-weight:var(--weight-bold); color:var(--accent); }
 @media (max-width:900px) { .cases { grid-template-columns:minmax(0, 1fr); } }
 @media (max-width:520px) { .case { height:auto; grid-template-columns:minmax(0, 1fr); grid-template-rows:auto 250px; gap:var(--s5); } .case-text { padding:var(--s6) var(--s6) 0; } .case img { width:62%; margin:0 auto; } }

@@ -104,7 +104,7 @@
     {
       "id": "1359998860",
       "name": "Appecedario",
-      "world": "#3a1764",
+      "world": "#24463a",
       "line": [
         "First letters are a game.",
         "Le prime lettere sono un gioco."
